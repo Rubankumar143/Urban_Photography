@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Portfolio of a professional urban photographer specializing in architectural geometry and cityscapes.">
+    <title>LUX | Urban Photography Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header id="header">
+        <div class="logo">LUX<span>.</span></div>
+        <div class="menu-toggle" id="menu-toggle">
+            <i class="fas fa-bars"></i>
+        </div>
+        <nav id="nav-menu">
+            <ul>
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#portfolio">Work</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <span class="hero-subtitle">Architectural Photography</span>
+            <h1>Capturing The<br>Soul of The City</h1>
+            <a href="#portfolio" class="btn">View Portfolio</a>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <h2 class="section-title">Selected Works</h2>
+        <div class="gallery-grid">
+            <!-- Item 1 -->
+            <div class="gallery-item">
+                <img src="images/portfolio-1.jpg" alt="Curved Skyscraper" loading="lazy">
+                <div class="gallery-overlay">
+                    <h3>The Cylinder</h3>
+                    <p>Berlin, 2023</p>
+                </div>
+            </div>
+            <!-- Item 2 -->
+            <div class="gallery-item">
+                <img src="images/portfolio-2.jpg" alt="Green Cityscape" loading="lazy">
+                <div class="gallery-overlay">
+                    <h3>Urban Jungle</h3>
+                    <p>Singapore, 2024</p>
+                </div>
+            </div>
+            <!-- Item 3 -->
+            <div class="gallery-item">
+                <img src="images/portfolio-3.jpg" alt="Blue Hour Skyline" loading="lazy">
+                <div class="gallery-overlay">
+                    <h3>Cobalt Heights</h3>
+                    <p>Shanghai, 2022</p>
+                </div>
+            </div>
+            <!-- Item 4 -->
+            <div class="gallery-item">
+                <img src="images/portfolio-4.jpg" alt="Abstract Glass Angle" loading="lazy">
+                <div class="gallery-overlay">
+                    <h3>Reflections</h3>
+                    <p>New York, 2023</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="about-image">
+            <img src="images/portfolio-1.jpg" alt="Photographer Portrait">
+        </div>
+        <div class="about-text">
+            <h2 class="section-title">The Vision</h2>
+            <p style="margin-bottom: 1.5rem;">
+                I am an architectural photographer obsessed with the interplay of light, shadow, and geometry in the
+                urban environment. My work seeks to uncover the hidden patterns and structural elegance that often go
+                unnoticed in our daily commute.
+            </p>
+            <p style="margin-bottom: 2rem;">
+                With over a decade of experience, I've documented the changing skylines of metropolises around the
+                globe, always searching for that perfect angle where engineering meets art.
+            </p>
+            <a href="#contact" class="btn">Get in Touch</a>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Get in Touch</h2>
+            <div class="contact-wrapper">
+
+                <!-- Contact Info -->
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <h3>Email</h3>
+                        <p><a href="mailto:lux.photography@gmail.com">lux.photography@gmail.com</a></p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <h3>Phone</h3>
+                        <p><a href="tel:+1234567890">+1 (555) 123-4567</a></p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h3>Location</h3>
+                        <p>New York, NY</p>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn send-btn">Send Message</button>
+                </form>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="social-links">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-behance"></i></a>
+        </div>
+        <p>&copy; 2025 LUX Photography. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
